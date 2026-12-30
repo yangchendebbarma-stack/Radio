@@ -1,0 +1,5 @@
+{
+  "name": "DigiRad",
+  "description": "Interactive medical radiology and anatomy education platform with multi-modality diagnostic imaging viewer, ultrasound, coronary angiography, and arthroscopy simulators, clinical cases, and spaced-repetition quizzes.",
+  "requestFramePermissions": []
+}
